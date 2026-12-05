@@ -164,11 +164,11 @@ Install and manage Persona mods **right on the Switch**: no PC, no CriPakTools, 
 ## 📰 Latest releases
 
 <!-- RELEASES:START -->
+- 🕷️ **Spider-Man 2 (Xbox)** [v0.5.1](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/tag/v0.5.1): Improved mapping and fixes from the previous version <sub>(2026-12-05)</sub>
 - 🕷️ **Spider-Man 2 (Xbox)** [v0.5.0](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/tag/v0.5.0): Original or Remaster, photo mode, 54 achievements and deko3d <sub>(2026-12-04)</sub>
 - 🃏 **Compendium (Persona mods)** [v0.0.5](https://github.com/SantiBros/Compendium-NX/releases/tag/v0.0.5) <sub>(2026-11-30)</sub>
 - 🎸 **Pepperland NX (The Beatles: Rock Band)** [v1.0.0](https://github.com/SantiBros/Pepperland-NX/releases/tag/v1.0.0): Pepperland NX 1.0.0: The Beatles: Rock Band for Nintendo Switch <sub>(2026-11-27)</sub>
 - 🕷️ **Spider-Man 2 (Xbox)** [v0.4.1](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/tag/v0.4.1): the European French, German and Spanish disc <sub>(2026-11-13)</sub>
-- 🕷️ **Spider-Man 2 (Xbox)** [v0.4.0](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/tag/v0.4.0): updates from the port, voices in another language, European editions, a closer 16:9 <sub>(2026-11-13)</sub>
 <!-- RELEASES:END -->
 
 <sub>Updated automatically from my projects' GitHub releases.</sub>
