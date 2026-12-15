@@ -17,7 +17,7 @@
 [![Profile views](https://komarev.com/ghpvc/?username=SantiBros&style=for-the-badge&color=2b2f38&label=Profile+views)](https://github.com/SantiBros)
 
 
-> 🎉 **NFS Most Wanted 2012 (Android) for Switch passed 1,000 downloads!** Thank you to everyone who played, tested and reported bugs. ❤️
+> 🎉 **Over 4,000 downloads across my projects!** NFS Most Wanted passed 2,000 and Spider-Man 2 passed 1,000. Thank you to everyone who played, tested and reported bugs. ❤️
 
 </div>
 
@@ -41,12 +41,20 @@
 
 The Android version of Most Wanted (2012), running on Switch.
 
-🎉 **Over 1,000 downloads. Thank you!**
+🎉 **Over 2,000 downloads. Thank you!**
 
-- 📺 720p handheld, 1080p docked
-- 🎮 Full controller support, optional gyro steering and vibration
-- 🌍 All 11 of the game's languages, and your game's own icon on the Homebrew Menu
-- 📴 Fully offline, with a debug menu for performance settings
+**New in 0.4.0:**
+- ⚙️ **Game Settings** inside the game's own menus, and **updates from the game**
+- 🎨 **deko3d** graphics (OpenGL as the automatic backup) and a CPU clock that rises only when needed
+- 🏆 **37 achievements**, **save states** in every race, and **your own songs** (MP3 and FLAC)
+- 🗺️ The real fix for the black map when docked
+
+Also: 720p handheld / 1080p docked, full controller support, gyro steering, vibration, all 11 languages, fully offline.
+
+<table><tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/NFSMostWanted2012-Android-Switch/main/docs/images/screenshots/game-settings.jpg" alt="The port's Game Settings inside the game's own menus"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/NFSMostWanted2012-Android-Switch/main/docs/images/screenshots/achievements.jpg" alt="The port's 37 achievements"></td>
+</tr></table>
 
 **[⬇️ Download](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/latest)** · **[📖 Install guide](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch#how-to-install)**
 
@@ -65,18 +73,28 @@ The Android version of Most Wanted (2012), running on Switch.
 
 The original Xbox game, swinging through New York on Switch.
 
-- 📺 480p, 720p and 1080p docked
-- 🖼️ 16:9 (wide or close view) or 4:3 with custom side borders, and a CRT filter
-- 🗣️ Voices in another language, and the European editions (now the French, German and Spanish disc too)
-- 🔄 **New in 0.4.0:** updates itself from the debug menu, and Switch button layout
+🎉 **Over 1,000 downloads. Thank you!**
 
-**[⬇️ Download](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/latest)** · **[📖 Install guide](https://github.com/SantiBros/SpiderMan2-2004-NX#how-to-install)**
+**New in 0.5:**
+- 🎬 **Original or Remaster** at every start: the game as it was on the Xbox, or with everything the port adds
+- 📸 **Photo mode** with six filters, and a button to hide the HUD
+- 🏆 **54 achievements** with their own icons, **save states** and 8 **HUD styles**
+- 🎮 The Switch's own button icons, a controls page, **deko3d** as an option, and menus in six languages
+
+Also: up to 1080p docked, 16:9 or 4:3 with custom sides, CRT filter, voices in other languages, US and European editions, updates itself.
+
+<table><tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/SpiderMan2-2004-NX/main/docs/images/screenshots/photo-mode.jpg" alt="Photo mode with the sepia filter"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/SpiderMan2-2004-NX/main/docs/images/screenshots/launcher-modes.jpg" alt="Choosing Original or Remaster Mode before the game"></td>
+</tr></table>
+
+**[🌐 Installer page](https://santibros.github.io/SpiderMan2-2004-NX/)** · **[📖 Install guide](https://github.com/SantiBros/SpiderMan2-2004-NX#how-to-install)**
 
 </td>
 </tr>
 </table>
 
-### 🎸 New: [Pepperland NX, The Beatles: Rock Band (Xbox 360) for Switch](https://github.com/SantiBros/Pepperland-NX)
+### 🎸 [Pepperland NX: The Beatles: Rock Band (Xbox 360) for Switch](https://github.com/SantiBros/Pepperland-NX)
 
 <a href="https://github.com/SantiBros/Pepperland-NX">
 <img src="https://raw.githubusercontent.com/SantiBros/Pepperland-NX/main/docs/images/banner.jpg" alt="Pepperland NX: The Beatles: Rock Band for Nintendo Switch" width="100%">
@@ -108,7 +126,7 @@ translated ahead of time for the Switch and drawn by a native Vulkan renderer.
 
 <sub>Real gameplay captured on a Switch Lite: the Cavern Club, the Ed Sullivan Show, Budokan and Abbey Road. You need your own copy of the Xbox 360 game.</sub>
 
-**[⬇️ Download](https://github.com/SantiBros/Pepperland-NX/releases)** · **[🌐 Installer page](https://santibros.github.io/Pepperland-NX/)** · **[📖 Install guide](https://github.com/SantiBros/Pepperland-NX#how-to-install)**
+**[⬇️ Download](https://github.com/SantiBros/Pepperland-NX/releases/latest)** · **[🌐 Installer page](https://santibros.github.io/Pepperland-NX/)** · **[📖 Install guide](https://github.com/SantiBros/Pepperland-NX#how-to-install)**
 
 
 ## 🧰 My homebrew tools
@@ -126,11 +144,12 @@ translated ahead of time for the Switch and drawn by a native Vulkan renderer.
 
 Install and manage Persona mods **right on the Switch**: no PC, no CriPakTools, no copying folders by hand.
 
-- 🌐 Browse GameBanana's Persona 5 Royal mods (Switch and PC) on the console
-- 📦 Builds the game's `PATCH1.CPK` on the Switch, and adapts many PC mods (even ones made to be packed on a PC)
-- 🧩 Aemulus packages, exefs patches and loose music files go where the game looks for them
-- 🔀 Load order and conflict warnings, Aemulus packages and other mod formats
-- 📱 Send a mod link from your phone with a QR code
+**New in 0.0.5:**
+- 🌃 A **new interface** made with Persona 5's style in mind: a city at night, a calendar-style page header, and installs as a **chat on a red phone**
+- 🎵 **Background music** with your own songs, and **updates from the app**
+- 🔢 Game versions recognised (1.01, 1.02…), and `PATCH1.CPK` built exactly like CriWare's own tool
+
+Also: browse GameBanana's Persona 5 Royal mods (Switch and PC) on the console, adapts many PC mods, Aemulus packages and exefs patches, load order and conflict warnings, and send a mod link from your phone.
 
 <table>
 <tr>
@@ -138,12 +157,12 @@ Install and manage Persona mods **right on the Switch**: no PC, no CriPakTools, 
 <td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/Compendium-NX/main/docs/images/screenshots/my-mods.jpg" alt="My mods: load order and conflicts"></td>
 </tr>
 <tr>
-<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/Compendium-NX/main/docs/images/screenshots/conflict.jpg" alt="Conflict warning before installing a mod"></td>
-<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/Compendium-NX/main/docs/images/screenshots/phone-link.jpg" alt="Sending a mod link from a phone"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/Compendium-NX/main/docs/images/screenshots/installed.jpg" alt="An install finished, told as messages on the red phone"></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/SantiBros/Compendium-NX/main/docs/images/screenshots/settings.jpg" alt="Settings: background music and updates"></td>
 </tr>
 </table>
 
-<sub>Shown with sample listings in place of GameBanana's. Still a test version: back up your saves.</sub>
+<sub>The 0.0.5 interface, shown with sample listings in place of GameBanana's. Still a test version: back up your saves.</sub>
 
 **[⬇️ Download](https://github.com/SantiBros/Compendium-NX/releases)** · **[📖 Install guide](https://github.com/SantiBros/Compendium-NX#how-to-install)** · **[🧪 Help test it](https://github.com/SantiBros/Compendium-NX#help-wanted-testers)**
 
@@ -155,10 +174,10 @@ Install and manage Persona mods **right on the Switch**: no PC, no CriPakTools, 
 
 | Project | Original platform | Latest version | Status |
 | --- | --- | --- | --- |
-| 🏎️ [NFS Most Wanted 2012](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch) | Android | ![v](https://img.shields.io/github/v/release/SantiBros/NFSMostWanted2012-Android-Switch?style=flat-square&color=FF6A2B&label=) | 🟢 Playable, in active development |
-| 🕷️ [Spider-Man 2](https://github.com/SantiBros/SpiderMan2-2004-NX) | Original Xbox (2004) | ![v](https://img.shields.io/github/v/release/SantiBros/SpiderMan2-2004-NX?style=flat-square&color=FF6A2B&label=) | 🟢 Playable, in active development |
-| 🃏 [Compendium](https://github.com/SantiBros/Compendium-NX) | Persona 5 Royal (Switch) mods | ![v](https://img.shields.io/github/v/release/SantiBros/Compendium-NX?include_prereleases&style=flat-square&color=FF6A2B&label=) | 🟡 Testing: most Switch mods on GameBanana install |
-| 🎸 [Pepperland NX](https://github.com/SantiBros/Pepperland-NX) | Xbox 360 (2009) | ![v](https://img.shields.io/github/v/release/SantiBros/Pepperland-NX?style=flat-square&color=FF6A2B&label=) | 🟢 1.0: first public release |
+| 🏎️ [NFS Most Wanted 2012](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch) | Android | ![v](https://img.shields.io/github/v/release/SantiBros/NFSMostWanted2012-Android-Switch?style=flat-square&color=FF6A2B&label=) | 🟢 0.4.0: deko3d, Game Settings, achievements, save states |
+| 🕷️ [Spider-Man 2](https://github.com/SantiBros/SpiderMan2-2004-NX) | Original Xbox (2004) | ![v](https://img.shields.io/github/v/release/SantiBros/SpiderMan2-2004-NX?style=flat-square&color=FF6A2B&label=) | 🟢 0.5: Original or Remaster, photo mode, achievements |
+| 🃏 [Compendium](https://github.com/SantiBros/Compendium-NX) | Persona 5 Royal (Switch) mods | ![v](https://img.shields.io/github/v/release/SantiBros/Compendium-NX?include_prereleases&style=flat-square&color=FF6A2B&label=) | 🟡 Testing (0.0.5): new interface, updates from the app |
+| 🎸 [Pepperland NX](https://github.com/SantiBros/Pepperland-NX) | Xbox 360 (2009) | ![v](https://img.shields.io/github/v/release/SantiBros/Pepperland-NX?style=flat-square&color=FF6A2B&label=) | 🟢 1.0: first public release, updates from the game |
 | ❓ Next port | Coming soon | | 🔜 In the works |
 
 ## 📰 Latest releases
@@ -177,12 +196,13 @@ Install and manage Persona mods **right on the Switch**: no PC, no CriPakTools, 
 
 ![C++](https://img.shields.io/badge/C++-2b2f38?style=flat-square&logo=cplusplus&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL_/_GLSL-2b2f38?style=flat-square&logo=opengl&logoColor=white)
+![deko3d](https://img.shields.io/badge/deko3d-2b2f38?style=flat-square)
 ![Vulkan](https://img.shields.io/badge/Vulkan-2b2f38?style=flat-square&logo=vulkan&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-2b2f38?style=flat-square&logo=cmake&logoColor=white)
 ![devkitPro](https://img.shields.io/badge/devkitPro_/_libnx-2b2f38?style=flat-square)
 ![Atmosphère](https://img.shields.io/badge/Atmosph%C3%A8re-2b2f38?style=flat-square)
 
-Reverse engineering, CPU recompilation (x86 and PowerPC), graphics translation to Vulkan, game file formats like CPK, and a lot of testing on real hardware. 🔍
+Reverse engineering, CPU recompilation (x86, ARM and PowerPC), graphics on OpenGL, Vulkan and deko3d (the Switch's own graphics API), game file formats like CPK, in-game updaters, and a lot of testing on real hardware. 🔍
 
 ## 📊 GitHub stats
 
@@ -205,7 +225,7 @@ Reverse engineering, CPU recompilation (x86 and PowerPC), graphics translation t
 
 ## 🔜 What's next
 
-More ports are on the way, Pepperland keeps improving after 1.0, and Compendium is growing toward more Persona games! ⭐ Star and 👀 watch the repos to get notified about new releases.
+More ports are on the way! Every port now updates itself from inside the game, Pepperland keeps improving after 1.0, and Compendium is polishing Persona 5 Royal support before more Persona games. ⭐ Star and 👀 watch the repos to get notified about new releases.
 
 ## 🐛 Found a bug?
 
@@ -244,17 +264,17 @@ Thank you both! ❤️
 
 <br>
 
-🎉 ¡El port de NFS Most Wanted 2012 (Android) superó las 1.000 descargas! Gracias a todos los que jugaron, probaron y reportaron errores.
+🎉 ¡Más de 4.000 descargas entre todos mis proyectos! NFS Most Wanted superó las 2.000 y Spider-Man 2 las 1.000. Gracias a todos los que jugaron, probaron y reportaron errores.
 
 Llevo juegos clásicos a Nintendo Switch como ports homebrew gratuitos y de código abierto:
 
-- 🏎️ **[NFS Most Wanted 2012 (Android)](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/blob/main/README.es.md)**
-- 🕷️ **[Spider-Man 2 (Xbox, 2004)](https://github.com/SantiBros/SpiderMan2-2004-NX/blob/main/README.es.md)**
+- 🏎️ **[NFS Most Wanted 2012 (Android)](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/blob/main/README.es.md)**: la 0.4.0 trae deko3d, ajustes dentro del juego, 37 logros, estados guardados, tus propias canciones y actualizaciones desde el juego
+- 🕷️ **[Spider-Man 2 (Xbox, 2004)](https://github.com/SantiBros/SpiderMan2-2004-NX/blob/main/README.es.md)**: la 0.5 trae modo Original o Remaster, modo foto, 54 logros, estilos de HUD y estados guardados
 - 🎸 **[Pepperland NX: The Beatles: Rock Band (Xbox 360)](https://github.com/SantiBros/Pepperland-NX/blob/main/README.es.md)**, ¡mi port más nuevo y el primero en llegar a la 1.0!
 
 Y también hago herramientas para la Switch:
 
-- 🃏 **[Compendium](https://github.com/SantiBros/Compendium-NX/blob/main/README.es.md)**: gestor de mods de Persona que instala mods de Persona 5 Royal directamente en la consola, sin PC (en pruebas)
+- 🃏 **[Compendium](https://github.com/SantiBros/Compendium-NX/blob/main/README.es.md)**: gestor de mods de Persona que instala mods de Persona 5 Royal directamente en la consola, sin PC. La 0.0.5 trae una interfaz nueva inspirada en Persona 5, música de fondo y actualizaciones desde la app (en pruebas)
 
 ¡Y vienen más! Necesitas tu propia copia de los juegos originales; ningún proyecto incluye
 archivos del juego. Si encuentras un error, abre un issue en el repositorio del proyecto.
