@@ -183,11 +183,11 @@ Also: browse GameBanana's Persona 5 Royal mods (Switch and PC) on the console, a
 ## 📰 Latest releases
 
 <!-- RELEASES:START -->
+- 🃏 **Compendium (Persona mods)** [v0.0.6](https://github.com/SantiBros/Compendium-NX/releases/tag/v0.0.6) <sub>(2026-12-25)</sub>
 - 🎸 **Pepperland NX (The Beatles: Rock Band)** [v1.1.0](https://github.com/SantiBros/Pepperland-NX/releases/tag/v1.1.0): Pepperland NX 1.1.0: Drums, Vocals, DLC, Theater Mode and Smart Auto Strum <sub>(2026-12-19)</sub>
 - 🏎️ **NFS Most Wanted 2012 (Android)** [v0.4.0](https://github.com/SantiBros/NFSMostWanted2012-Android-Switch/releases/tag/v0.4.0): deko3d, Game Settings, in-game updates, achievements, save states, your own songs <sub>(2026-12-15)</sub>
 - 🕷️ **Spider-Man 2 (Xbox)** [v0.5.1](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/tag/v0.5.1): Improved mapping and fixes from the previous version <sub>(2026-12-05)</sub>
 - 🕷️ **Spider-Man 2 (Xbox)** [v0.5.0](https://github.com/SantiBros/SpiderMan2-2004-NX/releases/tag/v0.5.0): Original or Remaster, photo mode, 54 achievements and deko3d <sub>(2026-12-04)</sub>
-- 🃏 **Compendium (Persona mods)** [v0.0.5](https://github.com/SantiBros/Compendium-NX/releases/tag/v0.0.5) <sub>(2026-11-30)</sub>
 <!-- RELEASES:END -->
 
 <sub>Updated automatically from my projects' GitHub releases.</sub>
